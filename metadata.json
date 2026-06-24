@@ -1,0 +1,6 @@
+{
+  "name": "White Rabbit Wraps - Event Lead Capture",
+  "description": "Sleek, high-performance lead capture and quote request page for White Rabbit Wraps events, complete with admin tracking dashboard and dynamic QR code generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
